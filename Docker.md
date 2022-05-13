@@ -12,3 +12,6 @@ Servers are managed by docker
 
 4) automatically restart container after reboot computer
     - https://docs.docker.com/config/containers/start-containers-automatically/
+
+5) how to deploy on docker container wiht mysqlclient in python
+    - https://stackoverflow.com/questions/25682408/docker-setup-with-a-mysql-container-for-a-python-app
