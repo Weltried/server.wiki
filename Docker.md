@@ -18,3 +18,9 @@ Servers are managed by docker
 
 6) A type of docker images differing via tags
     - https://no-easy-dev.tistory.com/entry/Docker-Docker-Image-Differences
+
+7) how to deploy container images (Not used on this project)
+    - https://cloud.google.com/container-registry/docs/pushing-and-pulling?hl=ko
+    - https://github.com/features/packages
+    - https://docs.docker.com/docker-hub/
+    - https://docs.docker.com/engine/reference/commandline/image_pull/
