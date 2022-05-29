@@ -15,3 +15,6 @@ Servers are managed by docker
 
 5) how to deploy on docker container wiht mysqlclient in python
     - https://stackoverflow.com/questions/25682408/docker-setup-with-a-mysql-container-for-a-python-app
+
+6) A type of docker images differing via tags
+    - https://no-easy-dev.tistory.com/entry/Docker-Docker-Image-Differences
